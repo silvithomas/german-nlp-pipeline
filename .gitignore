@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Data files (don't commit raw or translated CSVs)
+*.csv
+
+# Model cache
+.cache/
